@@ -1,16 +1,28 @@
-## Hi there 👋
+# 👋 Hi, I'm Nikita!
 
-<!--
-**arnor4eck/arnor4eck** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A junior **Java Developer** passionate about building quality and efficient solutions.
 
-Here are some ideas to get you started:
+🎓 Student at **RTU MIREA** (Russian Technological University), majoring in *Information Systems and Technologies*.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Interested in backend development, microservices, and database design. Always eager to learn new technologies and improve my skills.
+
+🌱 Currently focusing on **Spring Boot**, **Docker**, and **PostgreSQL**.
+
+---
+
+## 🛠 My Skills
+
+[![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?logo=openjdk&logoColor=white)](#)
+[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=fff)](#)
+[![Postgres](https://img.shields.io/badge/Postgres-%23316192.svg?logo=postgresql&logoColor=white)](#)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff)](#)
+[![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff)](#)
+
+---
+
+## 🌐 Portfolio
+
+Check out my portfolio with projects:  
+👉 **[arnor4eck.github.io/profile/](https://arnor4eck.github.io/profile/)**
+
+> Always open to new opportunities and interesting projects! 🚀
